@@ -1,6 +1,12 @@
 # hermes-budget
 
-3 Hermes agent profiles shared one API key. Profile #2 burned $2,000 on a retry loop between midnight and 4 AM. Nobody noticed until the credit card statement. **hermes-budget** enforces per-profile, per-session token limits with auto-pause — so one rogue agent can't bankrupt the others.
+> 3 Hermes agent profiles shared one API key. Profile #2 burned $2,000 on a retry loop between midnight and 4 AM. Nobody noticed until the credit card statement. **hermes-budget** enforces per-profile, per-session token limits with auto-pause — so one rogue agent can't bankrupt the others.
+
+## Real-World Pitfall
+
+> **3 agent profiles shared one API key. Profile #2 burned $2,000 on a retry loop between midnight and 4 AM.**
+>
+> Traditional rate limiting counts requests per minute. It doesn't answer the real question: how much has this specific agent spent today. MiMo is 45x cheaper than GPT-4o, so teams switch and run 10x more tasks. Budgets drain faster because volume explodes. Without per-profile enforcement, a $500 monthly budget gets exhausted in 3 days.
 
 ## Features
 
